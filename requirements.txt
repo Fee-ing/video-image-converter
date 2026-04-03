@@ -1,0 +1,19 @@
+# ============================================
+# 视频图片转换工具 - 依赖说明
+# ============================================
+# Python 依赖：pip install -r requirements.txt
+# 系统依赖：需要安装 ffmpeg（见下方说明）
+# ============================================
+
+# macOS
+#   brew install ffmpeg
+# Ubuntu/Debian
+#   sudo apt-get install ffmpeg
+# Windows
+#   从 https://ffmpeg.org/download.html 下载
+#   并添加到系统 PATH
+
+streamlit>=1.28.0
+opencv-python>=4.8.0
+Pillow>=9.0.0
+numpy>=1.21.0
